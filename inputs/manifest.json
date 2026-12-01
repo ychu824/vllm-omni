@@ -1,0 +1,12 @@
+{
+ "source": "/workspace/vllm-omni/tests/assets/qwen_image_edit/qwen_image_edit_2511_test2.png",
+ "source_sha256": "b13355115f5e5da9e3d146c4ad942eeba4e1c35005f786f44c0ea07f0298d024",
+ "files": {
+  "ref_1024x1024.png": "1768232e15fde23f2b85681e172ce1af6536cf00837fc4d3c12c6fa79193421a",
+  "ref_2048x2048.png": "2f60ba02ea5a2cdc71130194840818bd7c7a53656e2e79f28023ef030c8df026",
+  "ref_3024x4032.png": "be2cea4c78550b860a4c4a135ec30394d0070e1aa25486339e445ac0c548ddb3",
+  "ref_4080x4080.png": "b2adc0eac67856011e8744049ad6166f9094a8662c848a5e0681959802cb5dcc",
+  "ref_4096x4096.png": "04cf4c305442eaefdc823ec0a47462bbf5a403e562b7457bf27a030ea32275bb",
+  "photo_1024.pt": "ac381e8e1c391ff33e1cc0aa52c96dcc1fd73993db64ccead0c215d071a7eb3e"
+ }
+}
